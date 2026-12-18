@@ -419,3 +419,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-262 -->
 - #262: Pass delivery_id before penalty points when invoking decrease_reputation from dispute verdicts
+
+<!-- handsoff-issue-263 -->
+- #263: Allow refunding a disputed delivery when no driver has been assigned
