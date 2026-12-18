@@ -416,3 +416,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-75 -->
 - #75: Avoid saturating dispute timestamps and peer timelocks
+
+<!-- handsoff-issue-262 -->
+- #262: Pass delivery_id before penalty points when invoking decrease_reputation from dispute verdicts
