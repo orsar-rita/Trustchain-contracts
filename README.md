@@ -422,3 +422,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-263 -->
 - #263: Allow refunding a disputed delivery when no driver has been assigned
+
+<!-- handsoff-issue-264 -->
+- #264: Keep suspended driver status from blocking payout verdicts in resolve_dispute_pay_driver
